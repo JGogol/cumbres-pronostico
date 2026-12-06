@@ -1358,5 +1358,15 @@
   "tipo": "Cumbre",
   "horas": 1.1,
   "varios_dias": false
+ },
+ {
+  "n": 137,
+  "nombre": "Quebrada El Chacay – Uspallata 24k",
+  "lat": -32.5443,
+  "lon": -69.4704,
+  "alt": 2356,
+  "tipo": "Punto más alto",
+  "horas": 4.2,
+  "varios_dias": false
  }
 ]
