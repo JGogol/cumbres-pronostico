@@ -1368,5 +1368,15 @@
   "tipo": "Punto más alto",
   "horas": 4.2,
   "varios_dias": false
+ },
+ {
+  "n": 138,
+  "nombre": "Cascada del Yareta – Potrerillos 14k",
+  "lat": -32.8991,
+  "lon": -69.1919,
+  "alt": 1992,
+  "tipo": "Punto más alto",
+  "horas": 3.7,
+  "varios_dias": false
  }
 ]
