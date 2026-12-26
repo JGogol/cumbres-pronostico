@@ -1378,5 +1378,15 @@
   "tipo": "Punto más alto",
   "horas": 3.7,
   "varios_dias": false
+ },
+ {
+  "n": 139,
+  "nombre": "Paso Mausy–Parra – Vallecitos 15k",
+  "lat": -32.9465,
+  "lon": -69.4002,
+  "alt": 4316,
+  "tipo": "Punto más alto",
+  "horas": 5.3,
+  "varios_dias": false
  }
 ]
